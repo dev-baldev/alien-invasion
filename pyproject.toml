@@ -1,14 +1,12 @@
 [project]
 name = "alien-invasion"
 version = "0.1.0"
-description = "Add your description here"
+description = "alien invasion game"
 readme = "README.md"
-authors = [
-    { name = "dev-baldev", email = "github.headroom288@passmail.com" }
-]
 requires-python = ">=3.14"
+authors = [{ name = "dev-baldev", email = "github.headroom288@passmail.com" }]
 dependencies = [
-    "pygame>=2.6.1",
+  "pygame>=2.6.1",
 ]
 
 [project.scripts]
